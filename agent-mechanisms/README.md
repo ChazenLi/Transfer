@@ -2,6 +2,11 @@
 
 本专题解释 agent 如何调用模型、管理上下文、分派子任务，以及如何理解缓存、成本和可靠性。
 
+## 交接与当前进阶课程
+
+- [交接提示词与进阶学习清单](study-handoff-and-learning-list.md)：可复制到新会话的 prompt、学习进度与七个后续模块。
+- [Agent 的训练与信用分配](training-and-credit-assignment.md)：策略梯度、优势函数、时间尺度、过程奖励与离线训练局限。
+
 ## 阅读顺序
 
 1. [会话、子 agent、上下文窗口与缓存](context-and-cache.md)：从一次模型调用推导到多 agent 成本。
