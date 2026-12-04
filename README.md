@@ -10,6 +10,7 @@ A personal bank of long-form, AI-assisted study documents and the tooling that p
 
 | Path | What it is |
 |---|---|
+| [`agent-mechanisms/`](agent-mechanisms/) | Agent 机理讲解：会话、子 agent、上下文窗口、KV / prompt 缓存与成本；附工具、记忆、并发、安全和评估学习路线（Markdown） |
 | [`pcr-gene-cloning-and-directed-evolution/`](pcr-gene-cloning-and-directed-evolution/) | PCR、基因克隆与定向进化：26 章、6 组论文案例、42 份文献与勘误、10 幅原论文图；实验选择、文库概率与交互教学工具（Markdown + HTML） |
 | [`gene-libraries-cloning-and-aptamer-selection/`](gene-libraries-cloning-and-aptamer-selection/) | 基因文库构建与目的分子发现：基因组与 cDNA 文库、基因分离与克隆、Aptamer 筛选；17章、16篇原始研究、结果讨论与课题笔记（Markdown + 独立HTML） |
 | [`ap2-pip2-multiscale-research/`](ap2-pip2-multiscale-research/) | AP2–PIP₂分子互作与多尺度研究设计：15章研究案例、16篇原始研究、实验选择与结果推演；附动态成像专题（Markdown + 独立HTML） |
@@ -24,7 +25,7 @@ A personal bank of long-form, AI-assisted study documents and the tooling that p
 ## Conventions
 
 - Every top-level folder is one topic, self-contained, with its own `README.md`.
-- Long-form write-ups ship as a pair: `.md` (source) + `.html` (rendered).
+- Long-form write-ups ship as a pair: `.md` (source) + `.html` (rendered). The `agent-mechanisms/` topic currently uses Markdown only for direct GitHub reading and revision.
 - Reports generated on a schedule are archived by their statistics window, not by the date they were generated.
 
 ### crispr
