@@ -6,7 +6,8 @@
 
 1. [会话、子 agent、上下文窗口与缓存](context-and-cache.md)：从一次模型调用推导到多 agent 成本。
 2. [执行循环与工具调用](execution-loop-and-tools.md)：一句需求如何触发多次模型调用，谁执行操作，怎样判断完成。
-3. [Agent 还需要理解什么](learning-roadmap.md)：执行循环、记忆、工具、安全、并发与评估的基础学习路线。
-4. [Agent 进阶机理](advanced-mechanisms.md)：部分可观测性、压缩信息损失、故障恢复、并发一致性、评审错误相关性与验证器。已掌握基础可直接阅读。
+3. [上下文压缩的信息损失](context-compression-information-loss.md)：摘要为何导致错误决策、必须保留的状态，以及决策导向的压缩评估。
+4. [Agent 还需要理解什么](learning-roadmap.md)：执行循环、记忆、工具、安全、并发与评估的基础学习路线。
+5. [Agent 进阶机理](advanced-mechanisms.md)：部分可观测性、压缩信息损失、故障恢复、并发一致性、评审错误相关性与验证器。已掌握基础可直接阅读。
 
 本文以 Markdown 为正式交付格式，便于在 GitHub 阅读和持续修订。这里的通用原理不代表每个框架的具体实现；供应商缓存限制、价格和 API 字段应以其当前官方文档为准。
